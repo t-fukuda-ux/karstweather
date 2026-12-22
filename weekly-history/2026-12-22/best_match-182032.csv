@@ -1,0 +1,8 @@
+﻿issued_at,model,target_date,lead_days,weather,wcode,tmax_disp,tmin_disp,tmax_raw,tmin_raw,pop_max,precip_sum,snow_sum,source_revision
+2026-12-22T18:20:32+09:00,best_match,2026-12-22,0,"薄曇",2,6.1,-2.5,4.1,-2.5,0,0.0,,aa7cc25d548aaee9aca093d0192c6ef9a158ada0
+2026-12-22T18:20:32+09:00,best_match,2026-12-23,1,"弱霧雨",51,9.3,-1.6,7.3,-1.6,75,0.6,,aa7cc25d548aaee9aca093d0192c6ef9a158ada0
+2026-12-22T18:20:32+09:00,best_match,2026-12-24,2,"薄曇",2,10.3,0.6,8.3,0.6,29,0.0,,aa7cc25d548aaee9aca093d0192c6ef9a158ada0
+2026-12-22T18:20:32+09:00,best_match,2026-12-25,3,"弱い雨",61,6.2,-3.1,4.2,-3.1,61,6.8,,aa7cc25d548aaee9aca093d0192c6ef9a158ada0
+2026-12-22T18:20:32+09:00,best_match,2026-12-26,4,"雪",73,-3.5,-9.8,-4.0,-9.8,63,1.0,,aa7cc25d548aaee9aca093d0192c6ef9a158ada0
+2026-12-22T18:20:32+09:00,best_match,2026-12-27,5,"弱い雪",71,-3.8,-10.4,-5.8,-10.4,31,0.5,,aa7cc25d548aaee9aca093d0192c6ef9a158ada0
+2026-12-22T18:20:32+09:00,best_match,2026-12-28,6,"雪",73,-0.8,-6.9,-2.8,-6.9,48,3.9,,aa7cc25d548aaee9aca093d0192c6ef9a158ada0
